@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-04T23:45:35.785Z",
+  "updatedAt": "2026-12-07T03:14:59.331Z",
   "provider": "yahoo",
   "quotes": {
     "005930:KRX": {
-      "price": 188800,
+      "price": 186900,
       "currency": "KRW",
-      "sourceDate": "2026-12-04",
+      "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-04 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "000660:KRX": {
-      "price": 1253000,
+      "price": 1243000,
       "currency": "KRW",
-      "sourceDate": "2026-12-04",
+      "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-04 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "AAPL": {
       "price": 345.87,
