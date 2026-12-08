@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-07T14:59:19.232Z",
+  "updatedAt": "2026-12-08T04:12:31.170Z",
   "provider": "yahoo",
   "quotes": {
     "005930:KRX": {
-      "price": 185500,
+      "price": 184450,
       "currency": "KRW",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-08",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-08 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "000660:KRX": {
-      "price": 1234000,
+      "price": 1242000,
       "currency": "KRW",
-      "sourceDate": "2026-12-07",
+      "sourceDate": "2026-12-08",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-08 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "AAPL": {
-      "price": 350.49,
+      "price": 349.46,
       "currency": "USD",
       "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
       "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "MSFT": {
-      "price": 456.9,
+      "price": 458.57,
       "currency": "USD",
       "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
       "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "NVDA": {
-      "price": 129.12,
+      "price": 130.87,
       "currency": "USD",
       "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
       "sourceNote": "GitHub Actions에서 2026-12-07 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "GOOGL": {
-      "price": 289.23,
+      "price": 287.75,
       "currency": "USD",
       "sourceDate": "2026-12-07",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
