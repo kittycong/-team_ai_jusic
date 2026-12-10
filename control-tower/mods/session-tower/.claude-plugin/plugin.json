@@ -1,0 +1,1 @@
+{ "name": "session-tower", "version": "0.1.0", "description": "Per-session control tower pane: live status, current task, tool counts; /tower-send reports it to another session", "types": "./types/index.d.ts" }
