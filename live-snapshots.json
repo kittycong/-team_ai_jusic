@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-10T06:42:57.369Z",
+  "updatedAt": "2026-12-10T23:56:33.042Z",
   "provider": "yahoo",
   "quotes": {
     "005930:KRX": {
-      "price": 188200,
+      "price": 186900,
       "currency": "KRW",
       "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
       "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "000660:KRX": {
-      "price": 1272000,
+      "price": 1268000,
       "currency": "KRW",
       "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
       "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "AAPL": {
-      "price": 352.27,
+      "price": 341.43,
       "currency": "USD",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-09 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "MSFT": {
-      "price": 457.89,
+      "price": 441.6,
       "currency": "USD",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-09 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "NVDA": {
-      "price": 132.82,
+      "price": 125.57,
       "currency": "USD",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-09 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     },
     "GOOGL": {
-      "price": 282.54,
+      "price": 271.98,
       "currency": "USD",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "sourceLabel": "GitHub Actions / Yahoo Finance",
-      "sourceNote": "GitHub Actions에서 2026-12-09 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
+      "sourceNote": "GitHub Actions에서 2026-12-10 기준으로 Yahoo Finance 공개 시세를 반영했습니다."
     }
   }
 }
