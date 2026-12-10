@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컨트롤타워</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🗼 컨트롤타워</h1>
+  <div class="summary" id="summary"></div>
+  <div class="actions">
+    <button id="export">내보내기</button>
+    <label class="btn">가져오기<input type="file" id="import" accept="application/json" hidden></label>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <h2>에이전트 / 세션</h2>
+    <form id="agent-form">
+      <input name="name" placeholder="이름 (예: 시장분석 세션)" required maxlength="40">
+      <input name="task" placeholder="지금 하는 일" maxlength="120">
+      <select name="status">
+        <option value="working">작업 중</option>
+        <option value="waiting">입력 대기</option>
+        <option value="done">완료</option>
+        <option value="failed">실패</option>
+      </select>
+      <button>추가</button>
+    </form>
+    <ul id="agents" class="list"></ul>
+  </section>
+
+  <section class="panel">
+    <h2>할 일</h2>
+    <form id="task-form">
+      <input name="title" placeholder="할 일" required maxlength="120">
+      <select name="owner" id="owner"><option value="">담당 없음</option></select>
+      <button>추가</button>
+    </form>
+    <div class="cols">
+      <div><h3>할 일</h3><ul id="todo" class="list"></ul></div>
+      <div><h3>진행 중</h3><ul id="doing" class="list"></ul></div>
+      <div><h3>완료</h3><ul id="finished" class="list"></ul></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>메모</h2>
+    <textarea id="notes" placeholder="메모 · 데이터 · 링크를 자유롭게 적어 두세요"></textarea>
+  </section>
+
+  <section class="panel">
+    <h2>활동 기록</h2>
+    <ul id="log" class="list small"></ul>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
